@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+build
+Unstop_Certificates
+.git
+.gitignore
+npm-debug.log*
+yarn-debug.log*
+.pnpm-debug.log*
+.env*
+*.tsbuildinfo
+next-env.d.ts
+README.md

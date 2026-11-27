@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #090909;
+  --bg-pure-black: #000000;
+  --bg-charcoal: #141414;
+  --bg-elevated: #1b1b1b;
+  --bg-surface-hover: #232323;
+  --accent-red: #e50914;
+  --accent-red-hover: #f40612;
+  --accent-red-muted: rgba(229, 9, 20, 0.16);
+  --text-primary: #ffffff;
+  --text-secondary: #b3b3b3;
+  --text-muted: #7a7a7a;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --font-sans-body: var(--font-plus-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display-head: var(--font-bebas), var(--font-plus-jakarta), sans-serif;
+  --font-mono-code: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-obsidian);
+    color: var(--text-primary);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-obsidian);
+    color: var(--text-primary);
+    font-family: var(--font-sans-body);
+    min-height: 100dvh;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background-color: var(--accent-red);
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-red);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display-head);
+  letter-spacing: 0.04em;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono-code);
+}
+
+/* Netflix-inspired subtle surface & vignette helpers */
+.hero-vignette {
+  background:
+    linear-gradient(90deg, #090909 0%, rgba(9, 9, 9, 0.88) 42%, rgba(9, 9, 9, 0.35) 100%),
+    linear-gradient(180deg, rgba(9, 9, 9, 0.55) 0%, rgba(9, 9, 9, 0) 28%, rgba(9, 9, 9, 0.85) 82%, #090909 100%);
+}
+
+.card-depth {
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.card-depth:hover,
+.card-depth:focus-visible {
+  transform: translateY(-4px) scale(1.015);
+  border-color: var(--border-strong);
+}
+
+/* Abstract CSS-only card textures for projects */
+.pattern-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.pattern-radar {
+  background-image:
+    repeating-radial-gradient(
+      circle at 82% 24%,
+      rgba(229, 9, 20, 0.14) 0px,
+      rgba(229, 9, 20, 0.14) 1px,
+      transparent 1px,
+      transparent 34px
+    );
+}
+
+.pattern-horizon {
+  background-image:
+    repeating-linear-gradient(
+      -12deg,
+      rgba(14, 165, 233, 0.09) 0px,
+      rgba(14, 165, 233, 0.09) 1px,
+      transparent 1px,
+      transparent 22px
+    );
+}
+
+.pattern-botanical {
+  background-image:
+    radial-gradient(rgba(34, 197, 94, 0.16) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+/* Hide scrollbars cleanly for Netflix horizontal carousels while keeping keyboard/wheel usability */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Suppress native browser/webview video controls and timeline scrubbers on intro video */
+.intro-video-clean::-webkit-media-controls,
+.intro-video-clean::-webkit-media-controls-enclosure,
+.intro-video-clean::-webkit-media-controls-panel,
+.intro-video-clean::-webkit-media-controls-timeline,
+.intro-video-clean::-webkit-media-controls-current-time-display,
+.intro-video-clean::-webkit-media-controls-time-remaining-display {
+  display: none !important;
+  -webkit-appearance: none !important;
+  opacity: 0 !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card-depth:hover,
+  .card-depth:focus-visible {
+    transform: none;
+  }
+}

@@ -1,0 +1,72 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3953 >>
+stream
+1 1 1 rg
+0 0 595 842 re f
+0.898 0.035 0.078 rg 0 834 595 8 re f
+BT /F2 22 Tf 0.080 0.080 0.080 rg 48 795 Td (MAYAVATHI E.) Tj ET
+BT /F2 11 Tf 0.850 0.040 0.080 rg 48 775 Td (Full-Stack Developer | Information Technology Undergraduate) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 759 Td (Tirunelveli, Tamil Nadu, India  |  +91 7200975560  |  mayavath26@gmail.com) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 747 Td (GitHub: github.com/Mayavathi782  |  LinkedIn: linkedin.com/in/mayavathi-e-548770330) Tj ET
+0.85 0.85 0.85 RG 0.75 w 48 739 m 547 739 l S
+BT /F2 11 Tf 0.850 0.040 0.080 rg 48 721 Td (SUMMARY) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 706 Td (Third-year Information Technology undergraduate at National Engineering College, passionate about) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 694 Td (building practical software applications and exploring modern web technologies. Focused on Full-Stack) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 682 Td (Development and Software Engineering.) Tj ET
+BT /F2 11 Tf 0.850 0.040 0.080 rg 48 666 Td (EDUCATION) Tj ET
+BT /F1 9 Tf 0.080 0.080 0.080 rg 48 651 Td (National Engineering College, Kovilpatti - B.Tech Information Technology \(2024 - 2028\) | CGPA: 7.65) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 638 Td (Fatima Girls Higher Secondary School, Valioor - 12th Standard: 82.16% | SSLC \(10th\): 68.6%) Tj ET
+BT /F2 11 Tf 0.850 0.040 0.080 rg 48 622 Td (EXPERIENCE) Tj ET
+BT /F1 9 Tf 0.080 0.080 0.080 rg 48 607 Td (Alpha Business Solution Pvt. Ltd. - Full-Stack Development Intern \(6 Months, Online Internship\)) Tj ET
+BT /F1 9 Tf 0.080 0.080 0.080 rg 48 594 Td (Prodigy Infotech - Web Development Intern \(4 Weeks, Online Internship\)) Tj ET
+BT /F2 11 Tf 0.850 0.040 0.080 rg 48 578 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 563 Td (Programming Languages: C, C++, Java, Python) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 551 Td (Frontend Development: HTML, CSS, JavaScript, React.js, Vite) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 539 Td (Backend Development: Spring Boot, Node.js, Express.js) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 527 Td (Databases & Build Tools: MySQL, MongoDB, PostgreSQL, PL/SQL  |  Maven, Vite) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 515 Td (Professional Skills: Problem Solving, Teamwork, Leadership) Tj ET
+BT /F2 11 Tf 0.850 0.040 0.080 rg 48 499 Td (PROJECTS) Tj ET
+BT /F1 10 Tf 0.080 0.080 0.080 rg 48 484 Td (01. DiveSync - Personalized Driver Hiring Platform) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 472 Td (Platform helping customers hire verified drivers for their own cars via requirement-based matching,) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 461 Td (profile comparison, assignments, availability tracking, and secure payment management.) Tj ET
+BT /F1 10 Tf 0.080 0.080 0.080 rg 48 447 Td (02. RESCUEGRID - Emergency Response and Disaster Relief Management System) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 435 Td (Manages disaster situations through real-time information, priority-based incident management,) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 424 Td (hospital and shelter coordination, relief resource management, and donation coordination.) Tj ET
+BT /F1 10 Tf 0.080 0.080 0.080 rg 48 410 Td (03. Air Pollution-Weather Coupled Forecasting System - Environmental Monitoring) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 398 Td (Monitors air pollution and weather across Delhi NCR with 72-hour AQI forecasting, pollution maps,) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 387 Td (smoke-plume tracking, and health-related information.) Tj ET
+BT /F1 10 Tf 0.080 0.080 0.080 rg 48 373 Td (04. Farmers Consultation Portal - Agricultural Disease Diagnosis & Support System) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 361 Td (Digital platform helping farmers identify crop diseases using images, videos, suitable solutions,) Tj ET
+BT /F1 9 Tf 0.280 0.280 0.280 rg 48 350 Td (farmer consultation, and agricultural knowledge sharing.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4401
+%%EOF
